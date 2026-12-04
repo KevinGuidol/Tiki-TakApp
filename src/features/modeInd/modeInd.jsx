@@ -1,9 +1,17 @@
-import './modeInd.css'
+import { useNavigate } from "react-router-dom";
+import "./modeInd.css";
 
 export default function modeInd() {
+  const navigate = useNavigate();
   return (
     <>
       <h1>Home Individual</h1>
+      <button
+        onClick={() => {
+          navigate("/Ind/RulesAndPlayers");
+        }}>
+        Crear Partido
+      </button>
     </>
-  )
+  );
 }

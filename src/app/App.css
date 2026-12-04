@@ -3,3 +3,9 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+html, body, #root {
+  min-height: 100vh; /* Asegura que cubra todo el alto de la pantalla */
+  width: 100%;
+  background-color: #1f2946; /* Cambia este valor por el color que quieras */
+}

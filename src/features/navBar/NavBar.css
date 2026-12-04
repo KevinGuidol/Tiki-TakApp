@@ -1,32 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&display=swap');
+
+:root {
+  --martel-extrabold: normal 800 0.8rem "Martel Sans", sans-serif;
+}
+
 nav {
   background-color: #0b132b;
   width: 100vw;
   height: 3rem;
   display: flex;
-  justify-content: space-evenly;
+  justify-content: space-between;
+  align-items: center;
   padding: 2rem 1rem;
 }
-NavLink {
- color: white;   
-}
-.dropMenu {
-  display: none;
-  flex-direction: column;
-  height: 10rem;
-  width: 6rem;
-  background-color: #1c2541;
-  border: 2px solid #00203a;
+
+.logo{
+  font: var(--martel-extrabold);
+  font-weight: 900;
+  font-size: 2rem;
+  color: white;
+  text-decoration: none;
 }
 
-.visible {
+.profile {
+  font: var(--martel-extrabold);
+  color: white;
+  text-decoration: none;
+}
+
+.dropMenu {
+  font: var(--martel-extrabold);
+  position: absolute;
+  top: 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  height: 6rem;
+  width: 7.5rem;
+  background-color: #1c2541;
+  border: 2px solid #00203a;
+  list-style: none;
+  text-align: center;
+  border-radius: 0 0 1rem 1rem;
+  /* Esconde el menú */
+    max-height: 0;
+  overflow: hidden; /* Oculta las opciones mientras la altura es 0 */
+  padding: 0;
+  margin: 0;
+   /* Animación suave */
+  transition: max-height 0.7s ease, opacity 0.5s ease;
+  li {
+    width: 100%;
     display: flex;
+    justify-content: center;
+    border: 1 solid black;
+    border-radius: 1rem;
+  }
+}
+
+.dropMenu.visible {
+  max-height: 6rem;
+  display: flex;
+  flex-direction: column;
+  top: 3rem;
+  justify-content: space-around;
+  align-items: center;
+  height: 6rem;
+  transition: 0.7s;
+}
+.navLi {
+  display: block;
+  color: white;
+  width: 100%;
+  text-decoration: none;
+  text-align: center;
 }
 
 #buttonChangeMode {
+  font: var(--martel-extrabold);
   background-color: #1c2541;
-  height: 1.5rem;
-  width: 5rem;
+  height: 2.5rem;
+  width: 7.5rem;
   border-radius: 0.3rem;
   border: 2px solid #00203a;
   color: white;
+  cursor: pointer ;
 }
