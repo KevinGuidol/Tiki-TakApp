@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&display=swap");
 
 :root {
   --martel-extrabold: normal 800 0.8rem "Martel Sans", sans-serif;
@@ -15,15 +15,15 @@ nav {
   margin: 0rem 0rem 2rem 0rem;
 }
 
-.logo{
+.logo {
   font: var(--martel-extrabold);
   font-weight: 900;
   font-size: 2rem;
   color: white;
   text-decoration: none;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 #imgLogo {
   height: 5rem;
@@ -57,12 +57,14 @@ nav {
   text-align: center;
   border-radius: 0 0 1rem 1rem;
   /* Esconde el menú */
-    max-height: 0;
+  max-height: 0;
   overflow: hidden; /* Oculta las opciones mientras la altura es 0 */
   padding: 0;
   margin: 0;
-   /* Animación suave */
-  transition: max-height 0.7s ease, opacity 0.5s ease;
+  /* Animación suave */
+  transition:
+    max-height 0.7s ease,
+    opacity 0.5s ease;
   li {
     width: 100%;
     display: flex;
@@ -88,7 +90,7 @@ nav {
   width: 100%;
   text-decoration: none;
   text-align: center;
-  background-color:#1e263b ;
+  background-color: #1e263b;
 }
 
 #buttonChangeMode {
@@ -99,5 +101,54 @@ nav {
   border-radius: 0.3rem;
   border: 2px solid #00203a;
   color: white;
-  cursor: pointer ;
+  cursor: pointer;
+}
+
+/* Responsive */
+
+@media (max-width: 580px) {
+  .logo {
+    font-weight: 900;
+    font-size: 1.5rem;
+    color: white;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  #imgLogo {
+    height: 4rem;
+    width: 4rem;
+  }
+}
+
+@media (max-width: 460px) {
+  .logo {
+    font-weight: 900;
+    font-size: 1rem;
+    color: white;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  #imgLogo {
+    height: 3rem;
+    width: 3rem;
+  }
+}
+
+@media (max-width: 390px) {
+  .logo {
+    font-weight: 900;
+    font-size: 0.8rem;
+    color: white;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  #imgLogo {
+    display: none;
+  }
 }

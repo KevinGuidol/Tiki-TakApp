@@ -3,7 +3,7 @@ import { BrowserRouter, Route, Routes } from "react-router-dom";
 
 
 import  ModeHostRoutes  from "../features/modeHost/modeHost.routes.jsx";
-import  ModeIndRoutes  from "../features/modeInd/ModeInd.routes.jsx";
+import  ModeIndRoutes  from "../features/modeInd/modeInd.routes.jsx";
 import  NavBar  from "../features/navBar/NavBar.jsx";
 import  Profile  from "../features/authAndProfile/components/Profile.jsx"
 
