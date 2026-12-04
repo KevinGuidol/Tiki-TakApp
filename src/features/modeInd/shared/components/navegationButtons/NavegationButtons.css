@@ -1,0 +1,37 @@
+#buttonsContainer {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+  margin: 3rem 1rem;
+}
+
+.navigateButtons {
+  color: white;
+  border: 0.15rem solid;
+  border-radius: 5rem;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+#prevButton {
+  background: #ff0000;
+  background: linear-gradient(
+    138deg,
+    rgba(255, 0, 0, 1) 0%,
+    rgba(138, 21, 21, 1) 100%
+  );
+  border-color: #971a1a;
+}
+
+#sigButton {
+  background: #214696;
+  background: linear-gradient(
+    337deg,
+    rgba(33, 70, 150, 1) 0%,
+    rgba(86, 136, 245, 1) 100%
+  );
+  border-color: #234da8;
+}

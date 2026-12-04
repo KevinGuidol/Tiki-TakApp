@@ -12,12 +12,14 @@ function App() {
     <>
       <BrowserRouter>
         <NavBar/>
+        <section id="mainContent">
         <Routes>
           <Route index path="/home" element={<><h1>Home</h1></>} />
           <Route path="/profile" element={<Profile/>}/>
           {ModeIndRoutes()}
           {ModeHostRoutes()}
         </Routes>
+        </section>
       </BrowserRouter>
     </>
   );

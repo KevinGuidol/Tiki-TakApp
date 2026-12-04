@@ -6,12 +6,8 @@ export default function modeInd() {
   return (
     <>
       <h1>Home Individual</h1>
-      <button
-        onClick={() => {
-          navigate("/Ind/RulesAndPlayers");
-        }}>
-        Crear Partido
-      </button>
+      <button id="createMatchButton" className="navigateButtons" onClick={
+          () => {navigate("/Ind/RulesAndPlayers")}}>Crear Partido</button>
     </>
   );
 }

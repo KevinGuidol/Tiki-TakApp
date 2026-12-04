@@ -1,0 +1,10 @@
+#createMatchButton {
+  background: #212121;
+  background: linear-gradient(
+    30deg,
+    rgba(33, 33, 33, 1) 0%,
+    rgba(0, 0, 0, 1) 100%
+  );
+
+  border-color: rgb(44, 44, 44);
+}

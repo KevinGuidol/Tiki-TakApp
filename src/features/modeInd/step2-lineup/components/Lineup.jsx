@@ -1,16 +1,15 @@
 import { useNavigate } from "react-router-dom";
 import "./Lineup.css";
+import NavegationButtons from "../../shared/components/navegationButtons/NavegationButtons";
 
 export default function Lineup() {
-  const navigate = useNavigate()
+  const navigate = useNavigate();
   return (
     <>
       <h1>Lineup</h1>
-      <button onClick={
-        ()=> {navigate('/Ind/RulesAndPlayers')}
-        }>Volver</button>
-      <button onClick={
-        ()=> {navigate('/Ind/Recap')}}>Siguiente</button>
+      <NavegationButtons
+        props={["Volver", "/Ind/RulesAndPlayers", "Siguiente", "/Ind/Recap"]}
+      />
     </>
   );
 }

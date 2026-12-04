@@ -11,7 +11,8 @@ nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 2rem 1rem;
+  padding: 3rem 1rem;
+  margin: 0rem 0rem 2rem 0rem;
 }
 
 .logo{
@@ -21,7 +22,15 @@ nav {
   color: white;
   text-decoration: none;
 }
-
+#imgLogo {
+  height: 5rem;
+  width: 5rem;
+}
+#logoContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 .profile {
   font: var(--martel-extrabold);
   color: white;
