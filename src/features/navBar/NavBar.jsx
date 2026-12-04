@@ -27,7 +27,7 @@ export default function NavBar() {
             <li><NavLink className={"navLi"} onClick={() => {hideMenu()}} to="/ind">Modo Individual</NavLink></li>
         </ul>
         </div>
-        <NavLink className="logo" onClick={() => {hideMenu()}} to="/home">Tiki TakApp<img id='imgLogo' src={logo} alt="" /></NavLink>
+        <NavLink className="logo" onClick={() => {hideMenu()}} to="/">Tiki TakApp<img id='imgLogo' src={logo} alt="" /></NavLink>
         <NavLink className="profile" onClick={() => {hideMenu()}} to="/profile">Perfil</NavLink>
       
     </nav>
