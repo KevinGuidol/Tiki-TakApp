@@ -20,15 +20,14 @@ export default function NavBar() {
 
   return (
     <nav>
+        <div id='dropMenuContainer'>
         <button onClick={handleMode} id='buttonChangeMode'>Cambiar Modo</button>
         <ul className={dropMenu? 'dropMenu visible' : 'dropMenu' }>
             <li><NavLink className={"navLi"} onClick={() => {hideMenu()}} to="/host">Modo Host</NavLink></li>
             <li><NavLink className={"navLi"} onClick={() => {hideMenu()}} to="/ind">Modo Individual</NavLink></li>
         </ul>
-        <section id='logoContainer'>
-        <NavLink className="logo" onClick={() => {hideMenu()}} to="/home">Tiki TakApp</NavLink>
-        <img id='imgLogo' src={logo} alt="" />
-        </section>
+        </div>
+        <NavLink className="logo" onClick={() => {hideMenu()}} to="/home">Tiki TakApp<img id='imgLogo' src={logo} alt="" /></NavLink>
         <NavLink className="profile" onClick={() => {hideMenu()}} to="/profile">Perfil</NavLink>
       
     </nav>

@@ -21,26 +21,30 @@ nav {
   font-size: 2rem;
   color: white;
   text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 #imgLogo {
   height: 5rem;
   width: 5rem;
 }
-#logoContainer {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
+
 .profile {
   font: var(--martel-extrabold);
   color: white;
   text-decoration: none;
 }
 
+#dropMenuContainer {
+  position: relative;
+  display: inline-block;
+}
+
 .dropMenu {
   font: var(--martel-extrabold);
   position: absolute;
-  top: 3rem;
+  top: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -72,7 +76,7 @@ nav {
   max-height: 6rem;
   display: flex;
   flex-direction: column;
-  top: 3rem;
+  top: 100%;
   justify-content: space-around;
   align-items: center;
   height: 6rem;
@@ -84,6 +88,7 @@ nav {
   width: 100%;
   text-decoration: none;
   text-align: center;
+  background-color:#1e263b ;
 }
 
 #buttonChangeMode {
